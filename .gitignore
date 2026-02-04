@@ -1,0 +1,54 @@
+# --- SEGURIDAD Y CLAVES ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id_rsa
+secrets.*
+credentials.json
+
+# --- LOGS Y DEPURACIÓN ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+debug/
+
+# --- DEPENDENCIAS (No se suben, se instalan) ---
+node_modules/
+jspm_packages/
+venv/
+.venv/
+env/
+bin/
+obj/
+vendor/
+.pnp/
+.pnp.js
+api_env/
+.api_env
+
+# --- ARCHIVOS DE SISTEMA (Basura visual) ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.directory
+*.swp
+*~
+
+# --- BUILDS Y ARCHIVOS TEMPORALES ---
+dist/
+build/
+out/
+.cache/
+.serverless/
+.next/
+.nuxt/
+
+# --- IDEs (Opcional, pero recomendado) ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

@@ -1,0 +1,3 @@
+city,country,lat,lon,temp,feels_like,weather_main,weather_desc,humidity,wind_speed,timestamp
+Madrid,ES,40.4165,-3.7026,8.75,6.96,Clear,cielo claro,69,3.09,2025-11-18T20:02:04Z
+Barcelona,ES,41.3888,2.159,12.16,10.58,Clouds,muy nuboso,44,4.12,2025-11-18T20:02:06Z
